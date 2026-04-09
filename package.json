@@ -1,5 +1,5 @@
 {
-  "name": "@informatie-vlaanderen/test-message-generator",
+  "name": "@openldes/test-message-generator",
   "version": "0.0.1",
   "description": "Small tool to generate (test) messages based on a template.",
   "type": "module",
