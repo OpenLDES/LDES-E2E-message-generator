@@ -11,17 +11,17 @@
   "author": "Ranko Orlic",
   "license": "EUPL-1.2",
   "devDependencies": {
-    "@types/cron": "^2.0.1",
-    "@types/minimist": "^1.2.2",
-    "@types/mustache": "^4.2.2",
-    "@types/node": "^22.10.2",
-    "@types/node-fetch": "^2.6.12",
-    "typescript": "^5.7.2"
+    "@types/cron": "^2.4.3",
+    "@types/minimist": "^1.2.5",
+    "@types/mustache": "^4.2.6",
+    "@types/node": "^26.6.12",
+    "@types/node-fetch": "^2.6.13",
+    "typescript": "^7.1.2"
   },
   "dependencies": {
-    "cron": "^3.3.1",
+    "cron": "^5.0.1",
     "minimist": "^1.2.8",
     "mustache": "^4.2.0",
-    "node-fetch": "^3.3.1"
+    "node-fetch": "^3.3.2"
   }
 }
